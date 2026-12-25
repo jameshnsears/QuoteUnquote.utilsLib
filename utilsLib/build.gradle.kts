@@ -156,7 +156,7 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        minSdk = 31
+        minSdk = 30
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -240,20 +240,18 @@ android {
     lint {
         abortOnError = true
         checkAllWarnings = true
-        htmlReport = true
         warningsAsErrors = false
-        xmlReport = false
         targetSdk = 37
     }
 }
 
 dependencies {
-    "googleplayImplementation"("com.google.firebase:firebase-crashlytics:20.1.0")
-    implementation("androidx.annotation:annotation:1.10.0")
+    "googleplayImplementation"("com.google.firebase:firebase-crashlytics:21.1.1")
+    implementation("androidx.annotation:annotation:1.11.0")
     implementation("androidx.core:core-ktx:1.15.0") //   # stable, for Liar API: Fatal Exception: java.lang.NoSuchMethodError: No virtual method getRoundedCorner(I)Landroid/view/RoundedCorner; in class Landroid/view/Display
     implementation("com.jakewharton.timber:timber:5.0.1")
     testImplementation("androidx.test.ext:junit:1.3.0")
     testImplementation("androidx.test:runner:1.7.0")
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.robolectric:robolectric:4.16.1")
+    testImplementation("org.robolectric:robolectric:4.18.1")
 }
